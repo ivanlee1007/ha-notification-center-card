@@ -176,7 +176,6 @@ class NotificationChipCard extends HTMLElement {
 
   static getStubConfig() {
     return {
-      type: "custom:notification-chip-card",
       entity: "sensor.notification_feed",
       label: "",
       default_open: false,

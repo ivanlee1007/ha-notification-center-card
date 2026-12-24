@@ -191,7 +191,6 @@ class HaNotificationCenterCard extends HTMLElement {
 
   static getStubConfig() {
     return {
-      type: "custom:ha-notification-center-card",
       entity: "sensor.notification_feed",
       critical_entity: "binary_sensor.notification_any_critical",
       show_chip: true,
@@ -1149,9 +1148,9 @@ if (!customElements.get("ha-notification-center-card-editor")) {
 }
 
 window.customCards = window.customCards || [];
-if (!window.customCards.some((card) => card.type === "custom:ha-notification-center-card")) {
+if (!window.customCards.some((card) => card.type === "ha-notification-center-card")) {
   window.customCards.push({
-    type: "custom:ha-notification-center-card",
+    type: "ha-notification-center-card",
     name: "UNiNUS Notification Center",
     description: "通知中心面板 — 含 snooze 功能",
     preview: true,
@@ -1184,7 +1183,6 @@ class NotificationChipCard extends HTMLElement {
 
   static getStubConfig() {
     return {
-      type: "custom:notification-chip-card",
       entity: "sensor.notification_feed",
       label: "",
       default_open: false,
